@@ -1,5 +1,5 @@
 ## Features
-* Serving 3 regions: 
+* Serving hundreds cities in 3 regions: 
     * Poland and Central Europe (http://www.bus-polski.pl)
     * USA and Canada (http://us.megabus-calendar.net/)
     * Great Britain and Western Europe (http://uk.megabus-calendar.net/)
@@ -17,7 +17,8 @@
 * Easy to read calendar view
 * E-mail notifications about new tickets (Polski Bus only)
 * Allowing transfers for non-direct routes (eg. Paris -> London -> Glasgow)
-* Filters (price, travel time, transfer time)
+* Dynamic filters (price, travel time, transfer time)
+
 
 ## Reviews / feedback
 ### flyertalk.com
