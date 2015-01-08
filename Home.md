@@ -1,5 +1,5 @@
 ## Features
-* Serving hundreds cities in 3 regions: 
+* Serving hundreds of cities in 3 regions: 
     * Poland and Central Europe (http://www.bus-polski.pl)
     * USA and Canada (http://us.megabus-calendar.net/)
     * Great Britain and Western Europe (http://uk.megabus-calendar.net/)
