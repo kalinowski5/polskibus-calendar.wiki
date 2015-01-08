@@ -16,6 +16,8 @@
    * Link BUS
 * Easy to read calendar view
 * E-mail notifications about new tickets (Polski Bus only)
+* Allowing transfers for non-direct routes (eg. Paris -> London -> Glasgow)
+* Filters (price, travel time, transfer time)
 
 ## Reviews / feedback
 ### flyertalk.com
