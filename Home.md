@@ -1,6 +1,7 @@
-Welcome to the polskibus-calendar wiki!
-# Reviews / feedback
-## flyertalk.com
+## Features
+
+## Reviews / feedback
+**flyertalk.com**
 @aceofcards:
 >Wow so much easier to use than the their own website. Great job!
 
@@ -23,7 +24,7 @@ Welcome to the polskibus-calendar wiki!
 @et_phonehome:
 >Awesome! This will make mileage run positioning so much easier! Thanks!
 
-## forum.Fly4Free.pl
+**forum.fly4free.pl**
 @Mobilek:
 >Wyszukiwarka bardzo fajna. Działanie i estetyka na odpowiednim poziomie.
 
