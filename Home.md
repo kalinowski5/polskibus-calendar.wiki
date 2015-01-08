@@ -1,6 +1,9 @@
 Welcome to the polskibus-calendar wiki!
 # Reviews / feedback
 ## flyertalk.com
+@aceofcards:
+>Wow so much easier to use than the their own website. Great job!
+
 @xaliasx:
 >Thanks, that's awesome!
 
@@ -11,6 +14,8 @@ Welcome to the polskibus-calendar wiki!
 
 >Thanks!
 
+@Doctor of Credit:
+>Much better than the mega bus website
 
 ## forum.Fly4Free.pl
 @Mobilek:
