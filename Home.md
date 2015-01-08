@@ -17,6 +17,12 @@ Welcome to the polskibus-calendar wiki!
 @Doctor of Credit:
 >Much better than the mega bus website
 
+@UA Fan:
+>Excellent. I have recently started using megabus for trips from DFW to HOU. So this will come in handy.
+
+@et_phonehome:
+>Awesome! This will make mileage run positioning so much easier! Thanks!
+
 ## forum.Fly4Free.pl
 @Mobilek:
 >Wyszukiwarka bardzo fajna. Działanie i estetyka na odpowiednim poziomie.
@@ -26,3 +32,15 @@ Welcome to the polskibus-calendar wiki!
 
 @Mar77 
 >Rewelacja! Teraz jeszcze zrób takie coś z Megabusem
+
+@maciejwroclaw:
+>Bomba!
+
+@codriver:
+>Mega sprawa, gratuluję!
+
+@Beniasty:
+>Rewelacja !!, Gratulacje dla autora !
+
+@matt:
+>Świetna strona. Bardzo się przydaje. Pozdro! 
