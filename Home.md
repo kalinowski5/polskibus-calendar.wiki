@@ -1,9 +1,18 @@
 Welcome to the polskibus-calendar wiki!
 # Reviews / feedback
-## flyertalk.com:
+## flyertalk.com
+@xaliasx:
+>Thanks, that's awesome!
+
+@lurkgoddess:
+> oh my heavens, this thing is a life saver! I often travel megabus & amtrak and their site is just hideous having to click that forward arrow just to compare fares (up to three trips a day). So this will for sure come in handy. I hope you dont mind if I pass the link on. Shoot, of course you don't mind! 
+
+>*SO bookmarked*
+
+>Thanks!
 
 
-## forum.Fly4Free.pl:
+## forum.Fly4Free.pl
 @Mobilek:
 >Wyszukiwarka bardzo fajna. Działanie i estetyka na odpowiednim poziomie.
 
