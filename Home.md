@@ -1,7 +1,7 @@
 ## Features
 
 ## Reviews / feedback
-**flyertalk.com**
+### flyertalk.com
 @aceofcards:
 >Wow so much easier to use than the their own website. Great job!
 
@@ -24,7 +24,11 @@
 @et_phonehome:
 >Awesome! This will make mileage run positioning so much easier! Thanks!
 
-**forum.fly4free.pl**
+### forum.fly4free.pl
+
+@iwan-82:
+>Powiadomienia o nowej puli biletów przyszły idealnie. Kilka minut po dodaniu. Wielkie dzięki Kalinowski5. Uratowales moja kieszeń i pozwoliłeś ze dziewczyna jest happy (walentynki w Pradze za grosze). Dobra robota.
+
 @Mobilek:
 >Wyszukiwarka bardzo fajna. Działanie i estetyka na odpowiednim poziomie.
 
@@ -45,3 +49,7 @@
 
 @matt:
 >Świetna strona. Bardzo się przydaje. Pozdro! 
+
+@Pacjonek:
+>Wyszukiwarka wymiata. Od dawna trzeba było czegoś takiego
+
